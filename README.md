@@ -18,7 +18,7 @@ male and female penguins.
 Do male penguins weigh more than female penguins, and by how much?
 
 ## Main finding
-Male penguins are 682.24 g heavier than female penguins.
-In all species male penguins are heaviner than female penguins.
-Gentoo penguins are about 1.4 kg heavier on average
-than the other two species. Female Gentoo penguins are heavier than male penguins from the two species (i.e. Chinstrap and Adelie)
+Male penguins are 683.41 g heavier than female penguins.
+In all species male penguins are heavier than female penguins.
+Male Gentoo penguins are 805.09 g heavier on average than female Gentoo penguins, the largest male-female difference among the three species. 
+Female Gentoo penguins are heavier than male penguins from the other two species (i.e. Chinstrap and Adelie)
