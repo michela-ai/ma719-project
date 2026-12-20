@@ -2,7 +2,7 @@
 penguins data 
 
 ## Dataset
-The penguin dataset (penguins.csv) was provided through the MA719 teaching materials.
+The penguin dataset (penguins.csv) is a similar version of the one provided in class, but has more entries (344 vs 140). It was downloaded from https://github.com/mwaskom/seaborn-data/blob/master/penguins.csv?googsrc=ai-uk.
 
 ## Files
 - `my_penguin_analysis.ipynb`: main analysis and graphs.
