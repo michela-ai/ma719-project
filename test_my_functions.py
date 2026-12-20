@@ -16,3 +16,7 @@ def test_percent_difference_ten_percent_bigger():
 
 def test_percent_difference_equal_values_is_zero():
     assert percent_difference(50, 50) == 0
+
+
+def test_percent_difference_zero_reference_returns_none():
+    assert percent_difference(5, 0) is None
