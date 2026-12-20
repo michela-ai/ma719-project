@@ -8,7 +8,7 @@ The penguin dataset (penguins.csv) is a similar version of the one provided in c
 - `my_penguin_analysis.ipynb`: main analysis and graphs.
 - `my_penguin_functions.py`: two functions, `grams_to_kg` and
   `percent_difference`.
-- `test_my_functions.py`: four pytest tests for those functions.
+- `test_my_functions.py`: five pytest tests for those functions.
 - `penguins.csv`: the dataset used for the analysis.
 
 ## What this project is
